@@ -1,0 +1,10 @@
+com\proyecto\carrito\model\Producto.class
+com\proyecto\carrito\repository\ProductoRepository.class
+com\proyecto\carrito\model\CarritoItem.class
+com\proyecto\carrito\controller\CarritoController.class
+com\proyecto\carrito\service\ProductoService.class
+com\proyecto\carrito\service\CarritoService.class
+com\proyecto\carrito\repository\CarritoItemRepository.class
+com\proyecto\carrito\CarritoMigracionApplication.class
+com\proyecto\carrito\config\CodUsrFilter.class
+com\proyecto\carrito\controller\HomeController.class
